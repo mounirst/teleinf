@@ -1,0 +1,14 @@
+[Unit]
+Description=Service de capture info tic
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/tic
+ExecStart=/home/pi/tic/venv/bin/python /home/pi/tic/tic.py > /home/pi/tic/tic.log 2>&1
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
