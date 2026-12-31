@@ -1,6 +1,9 @@
 # teleinf
 teleinfo tic
 
+
+https://www.enedis.fr/media/2035/download
+
 # python
 (venv) pi@rpitic:~/tic $ pip freeze
 configparser==7.3.0
